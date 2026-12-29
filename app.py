@@ -94,7 +94,7 @@ for day in range(1, days + 1):
     })
     
     for item in snack_base:
-        daily_data[day]['Перекус'].append({
+        daily_data[day]['Обед'].append({
             'Продукт': item[0],
             'На_1_ч': item[1],
             'Всего': round(item[1] * people * season_coef)
