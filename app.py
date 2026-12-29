@@ -1,3 +1,18 @@
+st.set_page_config(
+    page_title="Походная раскладка",
+    page_icon="🏔️",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
+# Красивый разделитель
+st.markdown("""
+<hr style="
+    border: 0;
+    height: 2px;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    margin: 30px 0;
+">
+""", unsafe_allow_html=True)
 import streamlit as st
 import pandas as pd
 from io import BytesIO
