@@ -493,4 +493,9 @@ def create_excel_like_screenshot():
     
     for i, row_data in shopping_data.iterrows():
         row_idx = i + 1
-        ws2.write(row_idx, 0, row_data["Продукт"], cell
+        ws2.write(row_idx, 0, row_data["Продукт"], cell_fmt2)
+        ws2.write(row_idx, 1, row_data["Общий_вес_г"], num_fmt2)
+    
+    workbook.close()
+    output.seek(0)
+    return output.getvalue()
