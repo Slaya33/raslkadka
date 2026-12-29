@@ -131,7 +131,7 @@ for day in range(1, days + 1):
 # Плоская таблица для отображения на сайте
 flat_data = []
 for day in range(1, days + 1):
-    for meal in ['Завтрак', 'Перекус', 'Ужин']:
+    for meal in ['Завтрак', 'Обед', 'Ужин']:
         for item in daily_data[day][meal]:
             flat_data.append({
                 "День": day,
